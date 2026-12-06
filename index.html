@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NetFuse Platforms and Software - Digital Platforms and Software for Smart Development. Innovating Today, Empowering Tomorrow.">
+    <meta name="keywords" content="NetFuse, digital platforms, software, APK, downloads, smart development">
+    <title>NetFuse Platforms and Software | Innovating Today, Empowering Tomorrow</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link">
+                <img src="logo.png" alt="NetFuse Logo" class="nav-logo">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#downloads" class="nav-link">Downloads</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="terms.html" class="nav-link">Terms</a></li>
+                <li><a href="#" class="nav-link admin-btn" id="adminBtn">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <img src="logo.png" alt="NetFuse Platforms and Software" class="hero-logo">
+            <h1 class="hero-title">NetFuse <span class="orange">Platforms</span> and Software</h1>
+            <p class="hero-tagline" id="tagline">Innovating Today, Empowering Tomorrow</p>
+            <p class="hero-desc" id="heroDesc">Your trusted partner for digital platforms and innovative software solutions that drive smart development and digital transformation.</p>
+            <div class="hero-buttons">
+                <a href="#downloads" class="btn btn-primary">Explore Downloads</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="orange">Services</span></h2>
+                <p class="section-subtitle">Provision of Digital Platforms and Software for Smart Development</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Digital Platforms</h3>
+                    <p>Custom-built digital platforms designed to streamline operations, enhance user engagement, and accelerate digital transformation for businesses and individuals.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/><path d="M14.5 4l-5 16"/></svg>
+                    </div>
+                    <h3>Software Solutions</h3>
+                    <p>Innovative software applications tailored for smart development, productivity, and modern digital needs across various industries and use cases.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+                    </div>
+                    <h3>Mobile APK Publishing</h3>
+                    <p>Publish and distribute Android applications (APKs) securely. Users can easily discover and download the latest mobile software directly from our platform.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                    </div>
+                    <h3>File Distribution</h3>
+                    <p>Secure and reliable file uploading and downloading services. Share software packages, documents, tools, and resources with your audience efficiently.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads Section -->
+    <section id="downloads" class="section downloads">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Downloads & <span class="orange">Resources</span></h2>
+                <p class="section-subtitle">Access software, APKs, and digital tools. Free downloads for our community.</p>
+            </div>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="apk">APKs</button>
+                <button class="filter-btn" data-filter="software">Software</button>
+                <button class="filter-btn" data-filter="other">Other Files</button>
+            </div>
+            <div class="downloads-grid" id="downloadsGrid">
+                <!-- Dynamically populated -->
+            </div>
+            <div class="empty-state" id="emptyState" style="display: none;">
+                <p>No downloads available at the moment. Check back soon!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Features Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About <span class="orange">NetFuse</span></h2>
+                <p class="section-subtitle">Empowering the digital future through innovation</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p id="aboutText">NetFuse Platforms and Software is dedicated to providing cutting-edge digital platforms and software solutions that enable smart development. We bridge the gap between technology and accessibility by offering reliable channels for software distribution, APK publishing, and file sharing.</p>
+                    <p>Our mission is to innovate today so that individuals, developers, and organizations can be empowered tomorrow. Whether you need a custom digital platform, mobile application distribution, or secure file hosting for your community, NetFuse is your trusted partner.</p>
+                    <ul class="feature-list">
+                        <li><span class="check">✓</span> Secure file upload & download infrastructure</li>
+                        <li><span class="check">✓</span> Seamless APK publishing and distribution</li>
+                        <li><span class="check">✓</span> User-friendly digital platform solutions</li>
+                        <li><span class="check">✓</span> Continuous innovation and support</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-number" id="statDownloads">0</span>
+                        <span class="stat-label">Available Downloads</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Platform Access</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Commitment to Quality</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in <span class="orange">Touch</span></h2>
+                <p class="section-subtitle">We're here to help you with your digital platform and software needs</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:gnetfuse@gmail.com">gnetfuse@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon whatsapp">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/2348161412161" target="_blank" rel="noopener">+234 816 141 2161</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Online Presence</h4>
+                            <p>Stay connected for updates and new releases</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    <p class="form-note">Messages are handled via email. For faster response, use WhatsApp.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="NetFuse" class="footer-logo">
+                    <p>Innovating Today, Empowering Tomorrow</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#downloads">Downloads</a>
+                    <a href="#contact">Contact</a>
+                    <a href="terms.html">Terms & Conditions</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <a href="mailto:gnetfuse@gmail.com">gnetfuse@gmail.com</a>
+                    <a href="https://wa.me/2348161412161" target="_blank">WhatsApp: +234 816 141 2161</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> NetFuse Platforms and Software. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Modal -->
+    <div class="modal" id="adminModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content admin-modal">
+            <button class="modal-close" id="closeAdmin">&times;</button>
+            <div id="adminLoginView">
+                <h2>Admin Login</h2>
+                <p class="admin-note">Enter the admin password to manage downloads and site content.</p>
+                <form id="adminLoginForm">
+                    <div class="form-group">
+                        <label for="adminPassword">Password</label>
+                        <input type="password" id="adminPassword" required placeholder="Admin password">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                </form>
+                <p class="admin-hint">Default password: <code>netfuse2024</code> (change it after first login)</p>
+            </div>
+            <div id="adminPanelView" style="display: none;">
+                <h2>Admin Panel</h2>
+                <div class="admin-tabs">
+                    <button class="admin-tab active" data-tab="downloads">Manage Downloads</button>
+                    <button class="admin-tab" data-tab="content">Edit Content</button>
+                    <button class="admin-tab" data-tab="settings">Settings</button>
+                </div>
+
+                <!-- Downloads Tab -->
+                <div class="admin-tab-content active" id="tab-downloads">
+                    <h3>Add New Download</h3>
+                    <form id="addDownloadForm" class="admin-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dlTitle">Title *</label>
+                                <input type="text" id="dlTitle" required placeholder="e.g. MyApp v1.2">
+                            </div>
+                            <div class="form-group">
+                                <label for="dlCategory">Category *</label>
+                                <select id="dlCategory" required>
+                                    <option value="apk">APK</option>
+                                    <option value="software">Software</option>
+                                    <option value="other">Other Files</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="dlDesc">Description</label>
+                            <textarea id="dlDesc" rows="2" placeholder="Brief description of the file"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="dlUrl">Download URL *</label>
+                            <input type="url" id="dlUrl" required placeholder="https://... (Google Drive, MediaFire, direct link, etc.)">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dlVersion">Version</label>
+                                <input type="text" id="dlVersion" placeholder="e.g. 1.0.0">
+                            </div>
+                            <div class="form-group">
+                                <label for="dlSize">File Size</label>
+                                <input type="text" id="dlSize" placeholder="e.g. 25 MB">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Add Download</button>
+                    </form>
+                    <h3>Existing Downloads</h3>
+                    <div id="adminDownloadsList" class="admin-list"></div>
+                </div>
+
+                <!-- Content Tab -->
+                <div class="admin-tab-content" id="tab-content">
+                    <form id="editContentForm" class="admin-form">
+                        <div class="form-group">
+                            <label for="editTagline">Tagline</label>
+                            <input type="text" id="editTagline" placeholder="Innovating Today, Empowering Tomorrow">
+                        </div>
+                        <div class="form-group">
+                            <label for="editHeroDesc">Hero Description</label>
+                            <textarea id="editHeroDesc" rows="3"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="editAbout">About Text (first paragraph)</label>
+                            <textarea id="editAbout" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Content</button>
+                    </form>
+                </div>
+
+                <!-- Settings Tab -->
+                <div class="admin-tab-content" id="tab-settings">
+                    <form id="changePasswordForm" class="admin-form">
+                        <h3>Change Admin Password</h3>
+                        <div class="form-group">
+                            <label for="newPassword">New Password</label>
+                            <input type="password" id="newPassword" required minlength="6" placeholder="Minimum 6 characters">
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" required placeholder="Confirm new password">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Update Password</button>
+                    </form>
+                    <div class="admin-actions">
+                        <button class="btn btn-secondary" id="exportData">Export Data (JSON)</button>
+                        <button class="btn btn-danger" id="resetData">Reset All Data</button>
+                        <button class="btn btn-secondary" id="logoutAdmin">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
